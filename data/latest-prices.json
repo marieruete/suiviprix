@@ -1,6 +1,6 @@
 {
   "checkedAt": null,
-  "schedule": "Chaque lundi à 06:00 UTC (07:00 en hiver / 08:00 en été, heure de Paris)",
+  "schedule": "Chaque jour à 06:00 UTC (07:00 en hiver / 08:00 en été, heure de Paris)",
   "total": 8,
   "successful": 0,
   "failed": 0,
