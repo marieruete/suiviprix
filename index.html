@@ -20,7 +20,7 @@ h1{font-size:20px;margin:0}small,.muted{color:var(--muted)}.wrap{max-width:1180p
 <section class="cards"><div class="card"><div class="k">Produits suivis</div><div class="v" id="count">0</div></div><div class="card"><div class="k">Prix cible atteint</div><div class="v" id="reached">0</div></div><div class="card"><div class="k">Presque atteint</div><div class="v" id="near">0</div></div><div class="card"><div class="k">Économie potentielle</div><div class="v" id="saving">—</div></div></section>
 <div class="toolbar"><div><h2 style="margin:0;font-size:18px">Mes produits</h2><small>Compare les offres et définis ton prix idéal.</small></div><div class="filters"><input class="search" id="search" placeholder="Rechercher un produit…"><select id="category"><option value="">Toutes les catégories</option><option>Maison & décoration</option><option>Tech</option><option>Beauté & bien-être</option><option>Mobilité & voyage</option><option>Culture & loisirs</option><option>Autre</option></select><select id="status"><option value="">Toutes les alertes</option><option value="reached">Prix cible atteint</option><option value="near">Presque atteint</option><option value="watch">À surveiller</option></select></div></div>
 <div class="tablewrap"><table><thead><tr><th>Produit</th><th>Boutique</th><th>Prix actuel</th><th>Prix cible</th><th>Dernière vérification</th><th>Alerte</th><th></th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty" style="display:none">Aucun produit. Ajoute ton premier article pour commencer.</div></div>
-<div class="notice"><strong>À propos des alertes :</strong> les alertes se calculent automatiquement à partir des prix saisis. Cette version ne récupère pas encore les prix des boutiques en direct et n'envoie pas de notifications en arrière-plan. Les données sont enregistrées dans ce navigateur.</div>
+<div class="notice" id="autoCheckNotice"><strong>Surveillance automatique :</strong> contrôle des 8 offres enregistrées chaque lundi matin. <span id="autoCheckSummary">En attente du premier contrôle automatique.</span> <a class="link" href="https://github.com/marieruete/suiviprix/actions/workflows/price-check.yml" target="_blank" rel="noopener">Lancer un contrôle maintenant ↗</a><div class="sub" style="margin-top:5px">Les boutiques qui bloquent les requêtes automatiques ou chargent leur prix uniquement en JavaScript peuvent rester temporairement sans relevé.</div></div>
 </main>
 <div class="modal" id="modal"><div class="dialog"><h2 id="modalTitle">Ajouter un produit</h2><form id="form"><input type="hidden" id="pid"><div class="formgrid">
 <div class="field"><label>Catégorie</label><select id="cat"><option>Maison & décoration</option><option>Tech</option><option selected>Beauté & bien-être</option><option>Mobilité & voyage</option><option>Culture & loisirs</option><option>Autre</option></select></div>
@@ -44,7 +44,7 @@ localStorage.setItem(KEY, JSON.stringify(items));
 const $=id=>document.getElementById(id), euro=n=>n===''||n==null?'—':Number(n).toLocaleString('fr-FR',{style:'currency',currency:'EUR'});
 function save(){localStorage.setItem(KEY,JSON.stringify(items));render()}
 function state(p){if(p.price===''||p.target===''||p.price==null||p.target==null)return ['À renseigner','bad','watch'];let a=+p.price,b=+p.target;if(a<=b)return ['🔥 Prix cible atteint','good','reached'];if(a<=b*1.05)return ['Presque atteint','near','near'];return ['À surveiller','bad','watch']}
-function render(){let q=$('search').value.toLowerCase(),c=$('category').value,s=$('status').value;let shown=items.filter(p=>(!q||(p.name+' '+p.model+' '+p.shop).toLowerCase().includes(q))&&(!c||p.cat===c)&&(!s||state(p)[2]===s));$('rows').innerHTML=shown.map(p=>{let st=state(p);return `<tr><td><div class="product">${esc(p.name)}</div><div class="sub">${esc(p.cat)}${p.model?' · '+esc(p.model):''}</div></td><td>${p.shop?esc(p.shop):'—'}${p.url?`<div><a class="link" href="${safeUrl(p.url)}" target="_blank" rel="noopener">Voir l'offre ↗</a></div>`:''}</td><td class="price">${euro(p.price)}</td><td>${euro(p.target)}</td><td>${p.date||'—'}</td><td><span class="pill ${st[1]}">${st[0]}</span></td><td><button class="iconbtn" title="Voir l’historique" onclick="showHistory('${p.id}')">◷</button><button class="iconbtn" title="Modifier" onclick="edit('${p.id}')">✎</button><button class="iconbtn" title="Supprimer" onclick="removeItem('${p.id}')">×</button></td></tr>`}).join('');$('empty').style.display=shown.length?'none':'block';$('count').textContent=items.length;$('reached').textContent=items.filter(p=>state(p)[2]==='reached').length;$('near').textContent=items.filter(p=>state(p)[2]==='near').length;let save=items.reduce((a,p)=>a+(p.price!==''&&p.target!==''?Math.max(0,+p.price-+p.target):0),0);$('saving').textContent=euro(save)}
+function render(){let q=$('search').value.toLowerCase(),c=$('category').value,s=$('status').value;let shown=items.filter(p=>(!q||(p.name+' '+p.model+' '+p.shop).toLowerCase().includes(q))&&(!c||p.cat===c)&&(!s||state(p)[2]===s));$('rows').innerHTML=shown.map(p=>{let st=state(p);return `<tr><td><div class="product">${esc(p.name)}</div><div class="sub">${esc(p.cat)}${p.model?' · '+esc(p.model):''}</div></td><td>${p.shop?esc(p.shop):'—'}${p.url?`<div><a class="link" href="${safeUrl(p.url)}" target="_blank" rel="noopener">Voir l'offre ↗</a></div>`:''}</td><td class="price">${euro(p.price)}</td><td>${euro(p.target)}</td><td>${p.date||'—'}${p.lastCheckStatus==='error'?`<div class="sub" title="${esc(p.lastCheckError||'')}">Contrôle automatique indisponible</div>`:''}</td><td><span class="pill ${st[1]}">${st[0]}</span></td><td><button class="iconbtn" title="Voir l’historique" onclick="showHistory('${p.id}')">◷</button><button class="iconbtn" title="Modifier" onclick="edit('${p.id}')">✎</button><button class="iconbtn" title="Supprimer" onclick="removeItem('${p.id}')">×</button></td></tr>`}).join('');$('empty').style.display=shown.length?'none':'block';$('count').textContent=items.length;$('reached').textContent=items.filter(p=>state(p)[2]==='reached').length;$('near').textContent=items.filter(p=>state(p)[2]==='near').length;let save=items.reduce((a,p)=>a+(p.price!==''&&p.target!==''?Math.max(0,+p.price-+p.target):0),0);$('saving').textContent=euro(save)}
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function safeUrl(u){try{let x=new URL(u);return ['http:','https:'].includes(x.protocol)?esc(u):'#'}catch{return '#'}}
 function openModal(p){$('form').reset();$('pid').value=p?.id||'';$('modalTitle').textContent=p?'Modifier le produit':'Ajouter un produit';if(p){$('cat').value=p.cat;$('name').value=p.name;$('model').value=p.model||'';$('shop').value=p.shop||'';$('url').value=p.url||'';$('price').value=p.price??'';$('target').value=p.target??'';$('lowest').value=p.lowest??'';$('notes').value=p.notes||''}$('modal').classList.add('open')}
@@ -58,8 +58,44 @@ function showHistory(id){
 
 function removeItem(id){if(confirm('Supprimer ce produit ?')){items=items.filter(x=>x.id!==id);save()}}
 $('add').onclick=()=>openModal();$('cancel').onclick=()=>$('modal').classList.remove('open');$('modal').onclick=e=>{if(e.target===$('modal'))$('modal').classList.remove('open')};
-$('form').onsubmit=e=>{e.preventDefault();let id=$('pid').value,old=items.find(x=>x.id===id),p={id:id||crypto.randomUUID(),cat:$('cat').value,name:$('name').value.trim(),model:$('model').value.trim(),shop:$('shop').value.trim(),url:$('url').value.trim(),price:$('price').value,target:$('target').value,lowest:$('lowest').value,notes:$('notes').value.trim(),date:new Date().toLocaleDateString('fr-FR'),history:old?.history||[]};if(old&&old.price!==p.price&&p.price!=='')p.history.push({date:p.date,price:p.price});if(!old&&p.price!=='')p.history.push({date:p.date,price:p.price});if(old)items=items.map(x=>x.id===id?p:x);else items.push(p);save();$('modal').classList.remove('open')};
+$('form').onsubmit=e=>{e.preventDefault();let id=$('pid').value,old=items.find(x=>x.id===id),p={id:id||crypto.randomUUID(),cat:$('cat').value,name:$('name').value.trim(),model:$('model').value.trim(),shop:$('shop').value.trim(),url:$('url').value.trim(),price:$('price').value,target:$('target').value,lowest:$('lowest').value,notes:$('notes').value.trim(),date:new Date().toLocaleDateString('fr-FR'),updatedAtISO:new Date().toISOString(),history:old?.history||[]};if(old&&old.price!==p.price&&p.price!=='')p.history.push({date:p.date,price:p.price});if(!old&&p.price!=='')p.history.push({date:p.date,price:p.price});if(old)items=items.map(x=>x.id===id?p:x);else items.push(p);save();$('modal').classList.remove('open')};
 ['search','category','status'].forEach(id=>$(id).addEventListener('input',render));
 $('export').onclick=()=>{let cols=['cat','name','model','shop','url','price','target','lowest','date','notes'];let csv=[cols.join(';'),...items.map(p=>cols.map(k=>'"'+String(p[k]??'').replaceAll('"','""')+'"').join(';'))].join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='shopping-price-tracker-2027.csv';a.click();URL.revokeObjectURL(a.href)};
+function historyIdentity(h){return h.dateUTC||`${h.date||''}|${h.price??''}|${h.status||''}|${h.error||''}`}
+function sortHistory(a,b){const ta=Date.parse(a.dateUTC||'')||0,tb=Date.parse(b.dateUTC||'')||0;return ta-tb}
+function mergeAutomaticPrices(remoteItems){
+ if(!Array.isArray(remoteItems))return;
+ for(const remote of remoteItems){
+  let local=items.find(x=>x.id===remote.id);
+  if(!local){items.push({...remote});continue}
+  const all=new Map();
+  for(const h of [...(local.history||[]),...(remote.history||[])])all.set(historyIdentity(h),h);
+  local.history=[...all.values()].sort(sortHistory);
+  const checkedAt=Date.parse(remote.checkedAtISO||'');
+  const localEditAt=Date.parse(local.updatedAtISO||local.checkedAtISO||'');
+  if(remote.lastCheckStatus==='ok'&&remote.price!==''&&remote.price!=null&&(!Number.isFinite(localEditAt)||!Number.isFinite(checkedAt)||checkedAt>=localEditAt)){
+   local.price=remote.price;local.date=remote.date||local.date;local.lowest=remote.lowest??local.lowest;local.checkedAtISO=remote.checkedAtISO;
+  }
+  if(Number.isFinite(checkedAt)&&(!Number.isFinite(localEditAt)||checkedAt>=localEditAt)){
+   local.lastCheckStatus=remote.lastCheckStatus;local.lastCheckError=remote.lastCheckError||'';local.lastCheckSource=remote.lastCheckSource||'';
+   if(remote.lastCheckStatus==='error')local.date=remote.date||local.date;
+  }
+ }
+ localStorage.setItem(KEY,JSON.stringify(items));
+}
+async function loadAutomaticPrices(){
+ const status=$('autoCheckSummary');
+ try{
+  const response=await fetch('./data/latest-prices.json',{cache:'no-store'});
+  if(!response.ok)throw new Error(`HTTP ${response.status}`);
+  const data=await response.json();
+  mergeAutomaticPrices(data.items||[]);
+  const when=data.checkedAt?new Date(data.checkedAt).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Paris'}):null;
+  if(when){status.textContent=`Dernier contrôle : ${when} · ${data.successful??0} prix lus, ${data.failed??0} indisponibles.`}
+  else{status.textContent='Premier contrôle hebdomadaire en attente.'}
+  render();
+ }catch(error){status.textContent='Contrôle automatique configuré, mais les données du dernier contrôle ne sont pas encore disponibles.';console.warn('Chargement des prix automatiques impossible',error)}
+}
 render();
+loadAutomaticPrices();
 </script></body></html>
