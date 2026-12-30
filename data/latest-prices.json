@@ -1,0 +1,6795 @@
+{
+  "checkedAt": null,
+  "schedule": "Chaque lundi à 06:00 UTC (07:00 en hiver / 08:00 en été, heure de Paris)",
+  "total": 8,
+  "successful": 0,
+  "failed": 0,
+  "items": [
+    {
+      "id": "fauteuil-paraty-habitat-belgique",
+      "cat": "Maison & décoration",
+      "name": "Fauteuil Paraty",
+      "model": "",
+      "shop": "Habitat Belgique",
+      "url": "https://www.habitat-design.com/fr-be/p/paraty-fauteuil-en-tissu-3d-et-metal-rouge-et-noir",
+      "price": 559,
+      "target": "",
+      "lowest": 399,
+      "date": "29/12/2026 10:01",
+      "notes": "",
+      "history": [
+        {
+          "date": "30/11/2026 12:00",
+          "dateUTC": "2026-11-30T11:00:00.000Z",
+          "price": 399,
+          "listPrice": 549,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 14:49",
+          "dateUTC": "2026-11-30T13:49:33.882Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 15:34",
+          "dateUTC": "2026-11-30T14:34:06.385Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 16:01",
+          "dateUTC": "2026-11-30T15:01:10.245Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 19:01",
+          "dateUTC": "2026-11-30T18:01:13.896Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 07:01",
+          "dateUTC": "2026-12-01T06:01:11.204Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 10:01",
+          "dateUTC": "2026-12-01T09:01:11.775Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 13:01",
+          "dateUTC": "2026-12-01T12:01:11.372Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 16:01",
+          "dateUTC": "2026-12-01T15:01:16.560Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 19:01",
+          "dateUTC": "2026-12-01T18:01:15.315Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 07:01",
+          "dateUTC": "2026-12-02T06:01:11.273Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 10:01",
+          "dateUTC": "2026-12-02T09:01:13.598Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 13:01",
+          "dateUTC": "2026-12-02T12:01:13.812Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 16:01",
+          "dateUTC": "2026-12-02T15:01:16.602Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 19:01",
+          "dateUTC": "2026-12-02T18:01:17.853Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 07:01",
+          "dateUTC": "2026-12-03T06:01:13.352Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 10:01",
+          "dateUTC": "2026-12-03T09:01:12.618Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 13:01",
+          "dateUTC": "2026-12-03T12:01:14.121Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 16:01",
+          "dateUTC": "2026-12-03T15:01:15.463Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 19:01",
+          "dateUTC": "2026-12-03T18:01:20.354Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 07:01",
+          "dateUTC": "2026-12-04T06:01:12.968Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 10:01",
+          "dateUTC": "2026-12-04T09:01:09.878Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 13:01",
+          "dateUTC": "2026-12-04T12:01:16.320Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 16:01",
+          "dateUTC": "2026-12-04T15:01:17.094Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 19:01",
+          "dateUTC": "2026-12-04T18:01:19.216Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 07:01",
+          "dateUTC": "2026-12-05T06:01:10.839Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 10:01",
+          "dateUTC": "2026-12-05T09:01:20.261Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 13:01",
+          "dateUTC": "2026-12-05T12:01:11.137Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 16:01",
+          "dateUTC": "2026-12-05T15:01:10.779Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 19:01",
+          "dateUTC": "2026-12-05T18:01:16.370Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 07:01",
+          "dateUTC": "2026-12-06T06:01:12.295Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 10:01",
+          "dateUTC": "2026-12-06T09:01:15.338Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 13:01",
+          "dateUTC": "2026-12-06T12:01:13.454Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 16:01",
+          "dateUTC": "2026-12-06T15:01:13.136Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 19:01",
+          "dateUTC": "2026-12-06T18:01:17.048Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 07:01",
+          "dateUTC": "2026-12-07T06:01:16.357Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 10:01",
+          "dateUTC": "2026-12-07T09:01:16.686Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 13:01",
+          "dateUTC": "2026-12-07T12:01:18.218Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 16:01",
+          "dateUTC": "2026-12-07T15:01:17.314Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 19:01",
+          "dateUTC": "2026-12-07T18:01:22.702Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 07:01",
+          "dateUTC": "2026-12-08T06:01:17.674Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 10:01",
+          "dateUTC": "2026-12-08T09:01:16.396Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 13:01",
+          "dateUTC": "2026-12-08T12:01:16.772Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 16:01",
+          "dateUTC": "2026-12-08T15:01:18.812Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 19:01",
+          "dateUTC": "2026-12-08T18:01:23.877Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 07:01",
+          "dateUTC": "2026-12-09T06:01:16.571Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 10:01",
+          "dateUTC": "2026-12-09T09:01:17.474Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 13:01",
+          "dateUTC": "2026-12-09T12:01:21.026Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 16:01",
+          "dateUTC": "2026-12-09T15:01:22.005Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 19:01",
+          "dateUTC": "2026-12-09T18:01:26.685Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 07:01",
+          "dateUTC": "2026-12-10T06:01:18.489Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 10:01",
+          "dateUTC": "2026-12-10T09:01:14.863Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 13:01",
+          "dateUTC": "2026-12-10T12:01:16.727Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 16:01",
+          "dateUTC": "2026-12-10T15:01:22.380Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 19:01",
+          "dateUTC": "2026-12-10T18:01:23.648Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 07:01",
+          "dateUTC": "2026-12-11T06:01:16.808Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 10:01",
+          "dateUTC": "2026-12-11T09:01:16.942Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 13:01",
+          "dateUTC": "2026-12-11T12:01:19.918Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 16:01",
+          "dateUTC": "2026-12-11T15:01:20.608Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 19:01",
+          "dateUTC": "2026-12-11T18:01:27.218Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 07:01",
+          "dateUTC": "2026-12-12T06:01:18.903Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 10:01",
+          "dateUTC": "2026-12-12T09:01:16.409Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 13:01",
+          "dateUTC": "2026-12-12T12:01:17.446Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 16:01",
+          "dateUTC": "2026-12-12T15:01:16.433Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 19:01",
+          "dateUTC": "2026-12-12T18:01:21.533Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 07:01",
+          "dateUTC": "2026-12-13T06:01:19.136Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 10:01",
+          "dateUTC": "2026-12-13T09:01:18.230Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 13:01",
+          "dateUTC": "2026-12-13T12:01:19.829Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 16:01",
+          "dateUTC": "2026-12-13T15:01:16.632Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 19:01",
+          "dateUTC": "2026-12-13T18:01:23.760Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 07:01",
+          "dateUTC": "2026-12-14T06:01:18.120Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 10:01",
+          "dateUTC": "2026-12-14T09:01:18.090Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 13:01",
+          "dateUTC": "2026-12-14T12:01:21.553Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 16:01",
+          "dateUTC": "2026-12-14T15:01:26.096Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 19:01",
+          "dateUTC": "2026-12-14T18:01:25.612Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 07:01",
+          "dateUTC": "2026-12-15T06:01:20.110Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 10:01",
+          "dateUTC": "2026-12-15T09:01:18.736Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 13:01",
+          "dateUTC": "2026-12-15T12:01:23.699Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 16:01",
+          "dateUTC": "2026-12-15T15:01:25.592Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 19:01",
+          "dateUTC": "2026-12-15T18:01:30.079Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 07:01",
+          "dateUTC": "2026-12-16T06:01:20.601Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 10:01",
+          "dateUTC": "2026-12-16T09:01:20.917Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 13:01",
+          "dateUTC": "2026-12-16T12:01:21.909Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 16:01",
+          "dateUTC": "2026-12-16T15:01:25.710Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 19:01",
+          "dateUTC": "2026-12-16T18:01:28.856Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 07:01",
+          "dateUTC": "2026-12-17T06:01:20.331Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 10:01",
+          "dateUTC": "2026-12-17T09:01:20.519Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 13:01",
+          "dateUTC": "2026-12-17T12:01:23.947Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 16:01",
+          "dateUTC": "2026-12-17T15:01:31.409Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 19:01",
+          "dateUTC": "2026-12-17T18:01:30.972Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 07:01",
+          "dateUTC": "2026-12-18T06:01:24.803Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 10:01",
+          "dateUTC": "2026-12-18T09:01:21.388Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 13:01",
+          "dateUTC": "2026-12-18T12:01:23.124Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 16:01",
+          "dateUTC": "2026-12-18T15:01:25.449Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 19:01",
+          "dateUTC": "2026-12-18T18:01:28.600Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 07:01",
+          "dateUTC": "2026-12-19T06:01:22.462Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 10:01",
+          "dateUTC": "2026-12-19T09:01:20.342Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 13:01",
+          "dateUTC": "2026-12-19T12:01:22.249Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 16:01",
+          "dateUTC": "2026-12-19T15:01:23.648Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 19:01",
+          "dateUTC": "2026-12-19T18:01:26.230Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 07:01",
+          "dateUTC": "2026-12-20T06:01:20.660Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 10:01",
+          "dateUTC": "2026-12-20T09:01:20.588Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 13:01",
+          "dateUTC": "2026-12-20T12:01:20.821Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 16:01",
+          "dateUTC": "2026-12-20T15:01:21.416Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 19:01",
+          "dateUTC": "2026-12-20T18:01:25.617Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 07:01",
+          "dateUTC": "2026-12-21T06:01:23.431Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 10:01",
+          "dateUTC": "2026-12-21T09:01:23.804Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 13:01",
+          "dateUTC": "2026-12-21T12:01:25.246Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 16:01",
+          "dateUTC": "2026-12-21T15:01:27.279Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 19:01",
+          "dateUTC": "2026-12-21T18:01:31.588Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 07:01",
+          "dateUTC": "2026-12-22T06:01:25.483Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 10:01",
+          "dateUTC": "2026-12-22T09:01:23.263Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 13:01",
+          "dateUTC": "2026-12-22T12:01:28.565Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 16:01",
+          "dateUTC": "2026-12-22T15:01:26.836Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 19:01",
+          "dateUTC": "2026-12-22T18:01:30.624Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 07:01",
+          "dateUTC": "2026-12-23T06:01:26.804Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 10:01",
+          "dateUTC": "2026-12-23T09:01:25.692Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 13:01",
+          "dateUTC": "2026-12-23T12:01:26.121Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 16:01",
+          "dateUTC": "2026-12-23T15:01:27.056Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 19:01",
+          "dateUTC": "2026-12-23T18:01:30.851Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 07:01",
+          "dateUTC": "2026-12-24T06:01:24.727Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 10:01",
+          "dateUTC": "2026-12-24T09:01:23.139Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 13:01",
+          "dateUTC": "2026-12-24T12:01:27.198Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 16:01",
+          "dateUTC": "2026-12-24T15:01:25.379Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 19:01",
+          "dateUTC": "2026-12-24T18:01:28.418Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 07:01",
+          "dateUTC": "2026-12-25T06:01:24.153Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 10:01",
+          "dateUTC": "2026-12-25T09:01:23.279Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 13:01",
+          "dateUTC": "2026-12-25T12:01:27.612Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 16:01",
+          "dateUTC": "2026-12-25T15:01:25.039Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 19:01",
+          "dateUTC": "2026-12-25T18:01:30.425Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 07:01",
+          "dateUTC": "2026-12-26T06:01:21.004Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 10:01",
+          "dateUTC": "2026-12-26T09:01:22.574Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 13:01",
+          "dateUTC": "2026-12-26T12:01:22.932Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 16:01",
+          "dateUTC": "2026-12-26T15:01:23.677Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 19:01",
+          "dateUTC": "2026-12-26T18:01:27.516Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 07:01",
+          "dateUTC": "2026-12-27T06:01:37.746Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 10:01",
+          "dateUTC": "2026-12-27T09:01:22.388Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 13:01",
+          "dateUTC": "2026-12-27T12:01:24.368Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 16:01",
+          "dateUTC": "2026-12-27T15:01:24.889Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 19:01",
+          "dateUTC": "2026-12-27T18:01:31.980Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 07:01",
+          "dateUTC": "2026-12-28T06:01:26.282Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 10:01",
+          "dateUTC": "2026-12-28T09:01:26.597Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 13:01",
+          "dateUTC": "2026-12-28T12:01:27.958Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 15:54",
+          "dateUTC": "2026-12-28T14:54:02.862Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 16:01",
+          "dateUTC": "2026-12-28T15:01:28.808Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 19:01",
+          "dateUTC": "2026-12-28T18:01:34.683Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 07:01",
+          "dateUTC": "2026-12-29T06:01:27.901Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 10:01",
+          "dateUTC": "2026-12-29T09:01:27.379Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        }
+      ]
+    },
+    {
+      "id": "fauteuil-paraty-habitat-france",
+      "cat": "Maison & décoration",
+      "name": "Fauteuil Paraty",
+      "model": "",
+      "shop": "Habitat France",
+      "url": "https://www.habitat.fr/p/paraty-fauteuil-en-tissu-3d-et-metal-rouge-et-noir",
+      "price": 549,
+      "target": "",
+      "lowest": 399,
+      "date": "29/12/2026 10:01",
+      "notes": "",
+      "history": [
+        {
+          "date": "30/11/2026 12:00",
+          "dateUTC": "2026-11-30T11:00:00.000Z",
+          "price": 399,
+          "listPrice": 549,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 14:49",
+          "dateUTC": "2026-11-30T13:49:33.882Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 15:34",
+          "dateUTC": "2026-11-30T14:34:06.385Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 16:01",
+          "dateUTC": "2026-11-30T15:01:10.245Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 19:01",
+          "dateUTC": "2026-11-30T18:01:13.896Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 07:01",
+          "dateUTC": "2026-12-01T06:01:11.204Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 10:01",
+          "dateUTC": "2026-12-01T09:01:11.775Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 13:01",
+          "dateUTC": "2026-12-01T12:01:11.372Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 16:01",
+          "dateUTC": "2026-12-01T15:01:16.560Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 19:01",
+          "dateUTC": "2026-12-01T18:01:15.315Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 07:01",
+          "dateUTC": "2026-12-02T06:01:11.273Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 10:01",
+          "dateUTC": "2026-12-02T09:01:13.598Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 13:01",
+          "dateUTC": "2026-12-02T12:01:13.812Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 16:01",
+          "dateUTC": "2026-12-02T15:01:16.602Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 19:01",
+          "dateUTC": "2026-12-02T18:01:17.853Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 07:01",
+          "dateUTC": "2026-12-03T06:01:13.352Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 10:01",
+          "dateUTC": "2026-12-03T09:01:12.618Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 13:01",
+          "dateUTC": "2026-12-03T12:01:14.121Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 16:01",
+          "dateUTC": "2026-12-03T15:01:15.463Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 19:01",
+          "dateUTC": "2026-12-03T18:01:20.354Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 07:01",
+          "dateUTC": "2026-12-04T06:01:12.968Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 10:01",
+          "dateUTC": "2026-12-04T09:01:09.878Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 13:01",
+          "dateUTC": "2026-12-04T12:01:16.320Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 16:01",
+          "dateUTC": "2026-12-04T15:01:17.094Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 19:01",
+          "dateUTC": "2026-12-04T18:01:19.216Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 07:01",
+          "dateUTC": "2026-12-05T06:01:10.839Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 10:01",
+          "dateUTC": "2026-12-05T09:01:20.261Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 13:01",
+          "dateUTC": "2026-12-05T12:01:11.137Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 16:01",
+          "dateUTC": "2026-12-05T15:01:10.779Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 19:01",
+          "dateUTC": "2026-12-05T18:01:16.370Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 07:01",
+          "dateUTC": "2026-12-06T06:01:12.295Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 10:01",
+          "dateUTC": "2026-12-06T09:01:15.338Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 13:01",
+          "dateUTC": "2026-12-06T12:01:13.454Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 16:01",
+          "dateUTC": "2026-12-06T15:01:13.136Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 19:01",
+          "dateUTC": "2026-12-06T18:01:17.048Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 07:01",
+          "dateUTC": "2026-12-07T06:01:16.357Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 10:01",
+          "dateUTC": "2026-12-07T09:01:16.686Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 13:01",
+          "dateUTC": "2026-12-07T12:01:18.218Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 16:01",
+          "dateUTC": "2026-12-07T15:01:17.314Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 19:01",
+          "dateUTC": "2026-12-07T18:01:22.702Z",
+          "price": 399,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 07:01",
+          "dateUTC": "2026-12-08T06:01:17.674Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 10:01",
+          "dateUTC": "2026-12-08T09:01:16.396Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 13:01",
+          "dateUTC": "2026-12-08T12:01:16.772Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 16:01",
+          "dateUTC": "2026-12-08T15:01:18.812Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 19:01",
+          "dateUTC": "2026-12-08T18:01:23.877Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 07:01",
+          "dateUTC": "2026-12-09T06:01:16.571Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 10:01",
+          "dateUTC": "2026-12-09T09:01:17.474Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 13:01",
+          "dateUTC": "2026-12-09T12:01:21.026Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 16:01",
+          "dateUTC": "2026-12-09T15:01:22.005Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 19:01",
+          "dateUTC": "2026-12-09T18:01:26.685Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 07:01",
+          "dateUTC": "2026-12-10T06:01:18.489Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 10:01",
+          "dateUTC": "2026-12-10T09:01:14.863Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 13:01",
+          "dateUTC": "2026-12-10T12:01:16.727Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 16:01",
+          "dateUTC": "2026-12-10T15:01:22.380Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 19:01",
+          "dateUTC": "2026-12-10T18:01:23.648Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 07:01",
+          "dateUTC": "2026-12-11T06:01:16.808Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 10:01",
+          "dateUTC": "2026-12-11T09:01:16.942Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 13:01",
+          "dateUTC": "2026-12-11T12:01:19.918Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 16:01",
+          "dateUTC": "2026-12-11T15:01:20.608Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 19:01",
+          "dateUTC": "2026-12-11T18:01:27.218Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 07:01",
+          "dateUTC": "2026-12-12T06:01:18.903Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 10:01",
+          "dateUTC": "2026-12-12T09:01:16.409Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 13:01",
+          "dateUTC": "2026-12-12T12:01:17.446Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 16:01",
+          "dateUTC": "2026-12-12T15:01:16.433Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 19:01",
+          "dateUTC": "2026-12-12T18:01:21.533Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 07:01",
+          "dateUTC": "2026-12-13T06:01:19.136Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 10:01",
+          "dateUTC": "2026-12-13T09:01:18.230Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 13:01",
+          "dateUTC": "2026-12-13T12:01:19.829Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 16:01",
+          "dateUTC": "2026-12-13T15:01:16.632Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 19:01",
+          "dateUTC": "2026-12-13T18:01:23.760Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 07:01",
+          "dateUTC": "2026-12-14T06:01:18.120Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 10:01",
+          "dateUTC": "2026-12-14T09:01:18.090Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 13:01",
+          "dateUTC": "2026-12-14T12:01:21.553Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 16:01",
+          "dateUTC": "2026-12-14T15:01:26.096Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 19:01",
+          "dateUTC": "2026-12-14T18:01:25.612Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 07:01",
+          "dateUTC": "2026-12-15T06:01:20.110Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 10:01",
+          "dateUTC": "2026-12-15T09:01:18.736Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 13:01",
+          "dateUTC": "2026-12-15T12:01:23.699Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 16:01",
+          "dateUTC": "2026-12-15T15:01:25.592Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 19:01",
+          "dateUTC": "2026-12-15T18:01:30.079Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 07:01",
+          "dateUTC": "2026-12-16T06:01:20.601Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 10:01",
+          "dateUTC": "2026-12-16T09:01:20.917Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 13:01",
+          "dateUTC": "2026-12-16T12:01:21.909Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 16:01",
+          "dateUTC": "2026-12-16T15:01:25.710Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 19:01",
+          "dateUTC": "2026-12-16T18:01:28.856Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 07:01",
+          "dateUTC": "2026-12-17T06:01:20.331Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 10:01",
+          "dateUTC": "2026-12-17T09:01:20.519Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 13:01",
+          "dateUTC": "2026-12-17T12:01:23.947Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 16:01",
+          "dateUTC": "2026-12-17T15:01:31.409Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 19:01",
+          "dateUTC": "2026-12-17T18:01:30.972Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 07:01",
+          "dateUTC": "2026-12-18T06:01:24.803Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 10:01",
+          "dateUTC": "2026-12-18T09:01:21.388Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 13:01",
+          "dateUTC": "2026-12-18T12:01:23.124Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 16:01",
+          "dateUTC": "2026-12-18T15:01:25.449Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 19:01",
+          "dateUTC": "2026-12-18T18:01:28.600Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 07:01",
+          "dateUTC": "2026-12-19T06:01:22.462Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 10:01",
+          "dateUTC": "2026-12-19T09:01:20.342Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 13:01",
+          "dateUTC": "2026-12-19T12:01:22.249Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 16:01",
+          "dateUTC": "2026-12-19T15:01:23.648Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 19:01",
+          "dateUTC": "2026-12-19T18:01:26.230Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 07:01",
+          "dateUTC": "2026-12-20T06:01:20.660Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 10:01",
+          "dateUTC": "2026-12-20T09:01:20.588Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 13:01",
+          "dateUTC": "2026-12-20T12:01:20.821Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 16:01",
+          "dateUTC": "2026-12-20T15:01:21.416Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 19:01",
+          "dateUTC": "2026-12-20T18:01:25.617Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 07:01",
+          "dateUTC": "2026-12-21T06:01:23.431Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 10:01",
+          "dateUTC": "2026-12-21T09:01:23.804Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 13:01",
+          "dateUTC": "2026-12-21T12:01:25.246Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 16:01",
+          "dateUTC": "2026-12-21T15:01:27.279Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 19:01",
+          "dateUTC": "2026-12-21T18:01:31.588Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 07:01",
+          "dateUTC": "2026-12-22T06:01:25.483Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 10:01",
+          "dateUTC": "2026-12-22T09:01:23.263Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 13:01",
+          "dateUTC": "2026-12-22T12:01:28.565Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 16:01",
+          "dateUTC": "2026-12-22T15:01:26.836Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 19:01",
+          "dateUTC": "2026-12-22T18:01:30.624Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 07:01",
+          "dateUTC": "2026-12-23T06:01:26.804Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 10:01",
+          "dateUTC": "2026-12-23T09:01:25.692Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 13:01",
+          "dateUTC": "2026-12-23T12:01:26.121Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 16:01",
+          "dateUTC": "2026-12-23T15:01:27.056Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 19:01",
+          "dateUTC": "2026-12-23T18:01:30.851Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 07:01",
+          "dateUTC": "2026-12-24T06:01:24.727Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 10:01",
+          "dateUTC": "2026-12-24T09:01:23.139Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 13:01",
+          "dateUTC": "2026-12-24T12:01:27.198Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 16:01",
+          "dateUTC": "2026-12-24T15:01:25.379Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 19:01",
+          "dateUTC": "2026-12-24T18:01:28.418Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 07:01",
+          "dateUTC": "2026-12-25T06:01:24.153Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 10:01",
+          "dateUTC": "2026-12-25T09:01:23.279Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 13:01",
+          "dateUTC": "2026-12-25T12:01:27.612Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 16:01",
+          "dateUTC": "2026-12-25T15:01:25.039Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 19:01",
+          "dateUTC": "2026-12-25T18:01:30.425Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 07:01",
+          "dateUTC": "2026-12-26T06:01:21.004Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 10:01",
+          "dateUTC": "2026-12-26T09:01:22.574Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 13:01",
+          "dateUTC": "2026-12-26T12:01:22.932Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 16:01",
+          "dateUTC": "2026-12-26T15:01:23.677Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 19:01",
+          "dateUTC": "2026-12-26T18:01:27.516Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 07:01",
+          "dateUTC": "2026-12-27T06:01:37.746Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 10:01",
+          "dateUTC": "2026-12-27T09:01:22.388Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 13:01",
+          "dateUTC": "2026-12-27T12:01:24.368Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 16:01",
+          "dateUTC": "2026-12-27T15:01:24.889Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 19:01",
+          "dateUTC": "2026-12-27T18:01:31.980Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 07:01",
+          "dateUTC": "2026-12-28T06:01:26.282Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 10:01",
+          "dateUTC": "2026-12-28T09:01:26.597Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 13:01",
+          "dateUTC": "2026-12-28T12:01:27.958Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 15:54",
+          "dateUTC": "2026-12-28T14:54:02.862Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 16:01",
+          "dateUTC": "2026-12-28T15:01:28.808Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 19:01",
+          "dateUTC": "2026-12-28T18:01:34.683Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 07:01",
+          "dateUTC": "2026-12-29T06:01:27.901Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 10:01",
+          "dateUTC": "2026-12-29T09:01:27.379Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        }
+      ]
+    },
+    {
+      "id": "fauteuil-paraty-maison-canali-corse",
+      "cat": "Maison & décoration",
+      "name": "Fauteuil Paraty",
+      "model": "",
+      "shop": "Maison Canali (Corse)",
+      "url": "https://www.maisoncanali.com/boutique/paraty-fauteuil-rouge-coquelicot-et-metal-noir/",
+      "price": 604,
+      "target": "",
+      "lowest": 604,
+      "date": "29/12/2026 10:01",
+      "notes": "",
+      "history": [
+        {
+          "date": "30/11/2026 12:00",
+          "dateUTC": "2026-11-30T11:00:00.000Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 14:49",
+          "dateUTC": "2026-11-30T13:49:33.882Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 15:34",
+          "dateUTC": "2026-11-30T14:34:06.385Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 16:01",
+          "dateUTC": "2026-11-30T15:01:10.245Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 19:01",
+          "dateUTC": "2026-11-30T18:01:13.896Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 07:01",
+          "dateUTC": "2026-12-01T06:01:11.204Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 10:01",
+          "dateUTC": "2026-12-01T09:01:11.775Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 13:01",
+          "dateUTC": "2026-12-01T12:01:11.372Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 16:01",
+          "dateUTC": "2026-12-01T15:01:16.560Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 19:01",
+          "dateUTC": "2026-12-01T18:01:15.315Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 07:01",
+          "dateUTC": "2026-12-02T06:01:11.273Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 10:01",
+          "dateUTC": "2026-12-02T09:01:13.598Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 13:01",
+          "dateUTC": "2026-12-02T12:01:13.812Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 16:01",
+          "dateUTC": "2026-12-02T15:01:16.602Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 19:01",
+          "dateUTC": "2026-12-02T18:01:17.853Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 07:01",
+          "dateUTC": "2026-12-03T06:01:13.352Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 10:01",
+          "dateUTC": "2026-12-03T09:01:12.618Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 13:01",
+          "dateUTC": "2026-12-03T12:01:14.121Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 16:01",
+          "dateUTC": "2026-12-03T15:01:15.463Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 19:01",
+          "dateUTC": "2026-12-03T18:01:20.354Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 07:01",
+          "dateUTC": "2026-12-04T06:01:12.968Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 10:01",
+          "dateUTC": "2026-12-04T09:01:09.878Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 13:01",
+          "dateUTC": "2026-12-04T12:01:16.320Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 16:01",
+          "dateUTC": "2026-12-04T15:01:17.094Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 19:01",
+          "dateUTC": "2026-12-04T18:01:19.216Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 07:01",
+          "dateUTC": "2026-12-05T06:01:10.839Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 10:01",
+          "dateUTC": "2026-12-05T09:01:20.261Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site n'a pas répondu à temps",
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 13:01",
+          "dateUTC": "2026-12-05T12:01:11.137Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 16:01",
+          "dateUTC": "2026-12-05T15:01:10.779Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 19:01",
+          "dateUTC": "2026-12-05T18:01:16.370Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 07:01",
+          "dateUTC": "2026-12-06T06:01:12.295Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 10:01",
+          "dateUTC": "2026-12-06T09:01:15.338Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 13:01",
+          "dateUTC": "2026-12-06T12:01:13.454Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 16:01",
+          "dateUTC": "2026-12-06T15:01:13.136Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 19:01",
+          "dateUTC": "2026-12-06T18:01:17.048Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 07:01",
+          "dateUTC": "2026-12-07T06:01:16.357Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 10:01",
+          "dateUTC": "2026-12-07T09:01:16.686Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 13:01",
+          "dateUTC": "2026-12-07T12:01:18.218Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 16:01",
+          "dateUTC": "2026-12-07T15:01:17.314Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 19:01",
+          "dateUTC": "2026-12-07T18:01:22.702Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 07:01",
+          "dateUTC": "2026-12-08T06:01:17.674Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 10:01",
+          "dateUTC": "2026-12-08T09:01:16.396Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 13:01",
+          "dateUTC": "2026-12-08T12:01:16.772Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 16:01",
+          "dateUTC": "2026-12-08T15:01:18.812Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 19:01",
+          "dateUTC": "2026-12-08T18:01:23.877Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 07:01",
+          "dateUTC": "2026-12-09T06:01:16.571Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 10:01",
+          "dateUTC": "2026-12-09T09:01:17.474Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 13:01",
+          "dateUTC": "2026-12-09T12:01:21.026Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 16:01",
+          "dateUTC": "2026-12-09T15:01:22.005Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 19:01",
+          "dateUTC": "2026-12-09T18:01:26.685Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 07:01",
+          "dateUTC": "2026-12-10T06:01:18.489Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 10:01",
+          "dateUTC": "2026-12-10T09:01:14.863Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 13:01",
+          "dateUTC": "2026-12-10T12:01:16.727Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 16:01",
+          "dateUTC": "2026-12-10T15:01:22.380Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 19:01",
+          "dateUTC": "2026-12-10T18:01:23.648Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 07:01",
+          "dateUTC": "2026-12-11T06:01:16.808Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 10:01",
+          "dateUTC": "2026-12-11T09:01:16.942Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 13:01",
+          "dateUTC": "2026-12-11T12:01:19.918Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 16:01",
+          "dateUTC": "2026-12-11T15:01:20.608Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 19:01",
+          "dateUTC": "2026-12-11T18:01:27.218Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 07:01",
+          "dateUTC": "2026-12-12T06:01:18.903Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 10:01",
+          "dateUTC": "2026-12-12T09:01:16.409Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 13:01",
+          "dateUTC": "2026-12-12T12:01:17.446Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 16:01",
+          "dateUTC": "2026-12-12T15:01:16.433Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 19:01",
+          "dateUTC": "2026-12-12T18:01:21.533Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 07:01",
+          "dateUTC": "2026-12-13T06:01:19.136Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 10:01",
+          "dateUTC": "2026-12-13T09:01:18.230Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 13:01",
+          "dateUTC": "2026-12-13T12:01:19.829Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 16:01",
+          "dateUTC": "2026-12-13T15:01:16.632Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 19:01",
+          "dateUTC": "2026-12-13T18:01:23.760Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 07:01",
+          "dateUTC": "2026-12-14T06:01:18.120Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 10:01",
+          "dateUTC": "2026-12-14T09:01:18.090Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 13:01",
+          "dateUTC": "2026-12-14T12:01:21.553Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 16:01",
+          "dateUTC": "2026-12-14T15:01:26.096Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 19:01",
+          "dateUTC": "2026-12-14T18:01:25.612Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 07:01",
+          "dateUTC": "2026-12-15T06:01:20.110Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 10:01",
+          "dateUTC": "2026-12-15T09:01:18.736Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 13:01",
+          "dateUTC": "2026-12-15T12:01:23.699Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 16:01",
+          "dateUTC": "2026-12-15T15:01:25.592Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 19:01",
+          "dateUTC": "2026-12-15T18:01:30.079Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 07:01",
+          "dateUTC": "2026-12-16T06:01:20.601Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 10:01",
+          "dateUTC": "2026-12-16T09:01:20.917Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 13:01",
+          "dateUTC": "2026-12-16T12:01:21.909Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 16:01",
+          "dateUTC": "2026-12-16T15:01:25.710Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 19:01",
+          "dateUTC": "2026-12-16T18:01:28.856Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 07:01",
+          "dateUTC": "2026-12-17T06:01:20.331Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 10:01",
+          "dateUTC": "2026-12-17T09:01:20.519Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 13:01",
+          "dateUTC": "2026-12-17T12:01:23.947Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 16:01",
+          "dateUTC": "2026-12-17T15:01:31.409Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 19:01",
+          "dateUTC": "2026-12-17T18:01:30.972Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 07:01",
+          "dateUTC": "2026-12-18T06:01:24.803Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 10:01",
+          "dateUTC": "2026-12-18T09:01:21.388Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 13:01",
+          "dateUTC": "2026-12-18T12:01:23.124Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 16:01",
+          "dateUTC": "2026-12-18T15:01:25.449Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 19:01",
+          "dateUTC": "2026-12-18T18:01:28.600Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 07:01",
+          "dateUTC": "2026-12-19T06:01:22.462Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 10:01",
+          "dateUTC": "2026-12-19T09:01:20.342Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 13:01",
+          "dateUTC": "2026-12-19T12:01:22.249Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 16:01",
+          "dateUTC": "2026-12-19T15:01:23.648Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 19:01",
+          "dateUTC": "2026-12-19T18:01:26.230Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 07:01",
+          "dateUTC": "2026-12-20T06:01:20.660Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 10:01",
+          "dateUTC": "2026-12-20T09:01:20.588Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 13:01",
+          "dateUTC": "2026-12-20T12:01:20.821Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 16:01",
+          "dateUTC": "2026-12-20T15:01:21.416Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 19:01",
+          "dateUTC": "2026-12-20T18:01:25.617Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 07:01",
+          "dateUTC": "2026-12-21T06:01:23.431Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 10:01",
+          "dateUTC": "2026-12-21T09:01:23.804Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 13:01",
+          "dateUTC": "2026-12-21T12:01:25.246Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 16:01",
+          "dateUTC": "2026-12-21T15:01:27.279Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 19:01",
+          "dateUTC": "2026-12-21T18:01:31.588Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 07:01",
+          "dateUTC": "2026-12-22T06:01:25.483Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 10:01",
+          "dateUTC": "2026-12-22T09:01:23.263Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 13:01",
+          "dateUTC": "2026-12-22T12:01:28.565Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 16:01",
+          "dateUTC": "2026-12-22T15:01:26.836Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 19:01",
+          "dateUTC": "2026-12-22T18:01:30.624Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 07:01",
+          "dateUTC": "2026-12-23T06:01:26.804Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 10:01",
+          "dateUTC": "2026-12-23T09:01:25.692Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 13:01",
+          "dateUTC": "2026-12-23T12:01:26.121Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 16:01",
+          "dateUTC": "2026-12-23T15:01:27.056Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 19:01",
+          "dateUTC": "2026-12-23T18:01:30.851Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 07:01",
+          "dateUTC": "2026-12-24T06:01:24.727Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 10:01",
+          "dateUTC": "2026-12-24T09:01:23.139Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 13:01",
+          "dateUTC": "2026-12-24T12:01:27.198Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 16:01",
+          "dateUTC": "2026-12-24T15:01:25.379Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 19:01",
+          "dateUTC": "2026-12-24T18:01:28.418Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 07:01",
+          "dateUTC": "2026-12-25T06:01:24.153Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 10:01",
+          "dateUTC": "2026-12-25T09:01:23.279Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 13:01",
+          "dateUTC": "2026-12-25T12:01:27.612Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 16:01",
+          "dateUTC": "2026-12-25T15:01:25.039Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 19:01",
+          "dateUTC": "2026-12-25T18:01:30.425Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 07:01",
+          "dateUTC": "2026-12-26T06:01:21.004Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 10:01",
+          "dateUTC": "2026-12-26T09:01:22.574Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 13:01",
+          "dateUTC": "2026-12-26T12:01:22.932Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 16:01",
+          "dateUTC": "2026-12-26T15:01:23.677Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 19:01",
+          "dateUTC": "2026-12-26T18:01:27.516Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 07:01",
+          "dateUTC": "2026-12-27T06:01:37.746Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 10:01",
+          "dateUTC": "2026-12-27T09:01:22.388Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 13:01",
+          "dateUTC": "2026-12-27T12:01:24.368Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 16:01",
+          "dateUTC": "2026-12-27T15:01:24.889Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 19:01",
+          "dateUTC": "2026-12-27T18:01:31.980Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 07:01",
+          "dateUTC": "2026-12-28T06:01:26.282Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 10:01",
+          "dateUTC": "2026-12-28T09:01:26.597Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 13:01",
+          "dateUTC": "2026-12-28T12:01:27.958Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 15:54",
+          "dateUTC": "2026-12-28T14:54:02.862Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 16:01",
+          "dateUTC": "2026-12-28T15:01:28.808Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 19:01",
+          "dateUTC": "2026-12-28T18:01:34.683Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 07:01",
+          "dateUTC": "2026-12-29T06:01:27.901Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 10:01",
+          "dateUTC": "2026-12-29T09:01:27.379Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        }
+      ]
+    },
+    {
+      "id": "canap-lazare-3-places-convertible-la-redoute-belgique",
+      "cat": "Maison & décoration",
+      "name": "Canapé Lazare 3 places convertible",
+      "model": "",
+      "shop": "La Redoute Belgique",
+      "url": "https://www.laredoute.be/ppdp/prod-351427469.aspx",
+      "price": 3600,
+      "target": "",
+      "lowest": 3060,
+      "date": "02/12/2026 00:21",
+      "notes": "",
+      "history": [
+        {
+          "date": "30/11/2026 12:00",
+          "dateUTC": "2026-11-30T11:00:00.000Z",
+          "price": 3060,
+          "listPrice": 3600,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 14:49",
+          "dateUTC": "2026-11-30T13:49:33.882Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 15:34",
+          "dateUTC": "2026-11-30T14:34:06.385Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 16:01",
+          "dateUTC": "2026-11-30T15:01:10.245Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 19:01",
+          "dateUTC": "2026-11-30T18:01:13.896Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 07:01",
+          "dateUTC": "2026-12-01T06:01:11.204Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 10:01",
+          "dateUTC": "2026-12-01T09:01:11.775Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 13:01",
+          "dateUTC": "2026-12-01T12:01:11.372Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 16:01",
+          "dateUTC": "2026-12-01T15:01:16.560Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 19:01",
+          "dateUTC": "2026-12-01T18:01:15.315Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 00:21",
+          "dateUTC": "2026-12-01T23:21:27.654Z",
+          "price": 3600,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "à la main"
+        },
+        {
+          "date": "02/12/2026 07:01",
+          "dateUTC": "2026-12-02T06:01:11.273Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 10:01",
+          "dateUTC": "2026-12-02T09:01:13.598Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 13:01",
+          "dateUTC": "2026-12-02T12:01:13.812Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 16:01",
+          "dateUTC": "2026-12-02T15:01:16.602Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 19:01",
+          "dateUTC": "2026-12-02T18:01:17.853Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 07:01",
+          "dateUTC": "2026-12-03T06:01:13.352Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 10:01",
+          "dateUTC": "2026-12-03T09:01:12.618Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 13:01",
+          "dateUTC": "2026-12-03T12:01:14.121Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 16:01",
+          "dateUTC": "2026-12-03T15:01:15.463Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 19:01",
+          "dateUTC": "2026-12-03T18:01:20.354Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 07:01",
+          "dateUTC": "2026-12-04T06:01:12.968Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 10:01",
+          "dateUTC": "2026-12-04T09:01:09.878Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 13:01",
+          "dateUTC": "2026-12-04T12:01:16.320Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 16:01",
+          "dateUTC": "2026-12-04T15:01:17.094Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 19:01",
+          "dateUTC": "2026-12-04T18:01:19.216Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 07:01",
+          "dateUTC": "2026-12-05T06:01:10.839Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 10:01",
+          "dateUTC": "2026-12-05T09:01:20.261Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 13:01",
+          "dateUTC": "2026-12-05T12:01:11.137Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 16:01",
+          "dateUTC": "2026-12-05T15:01:10.779Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 19:01",
+          "dateUTC": "2026-12-05T18:01:16.370Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 07:01",
+          "dateUTC": "2026-12-06T06:01:12.295Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 10:01",
+          "dateUTC": "2026-12-06T09:01:15.338Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 13:01",
+          "dateUTC": "2026-12-06T12:01:13.454Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 16:01",
+          "dateUTC": "2026-12-06T15:01:13.136Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 19:01",
+          "dateUTC": "2026-12-06T18:01:17.048Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 07:01",
+          "dateUTC": "2026-12-07T06:01:16.357Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 10:01",
+          "dateUTC": "2026-12-07T09:01:16.686Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 13:01",
+          "dateUTC": "2026-12-07T12:01:18.218Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 16:01",
+          "dateUTC": "2026-12-07T15:01:17.314Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 19:01",
+          "dateUTC": "2026-12-07T18:01:22.702Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 07:01",
+          "dateUTC": "2026-12-08T06:01:17.674Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 10:01",
+          "dateUTC": "2026-12-08T09:01:16.396Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 13:01",
+          "dateUTC": "2026-12-08T12:01:16.772Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 16:01",
+          "dateUTC": "2026-12-08T15:01:18.812Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 19:01",
+          "dateUTC": "2026-12-08T18:01:23.877Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 07:01",
+          "dateUTC": "2026-12-09T06:01:16.571Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 10:01",
+          "dateUTC": "2026-12-09T09:01:17.474Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 13:01",
+          "dateUTC": "2026-12-09T12:01:21.026Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 16:01",
+          "dateUTC": "2026-12-09T15:01:22.005Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 19:01",
+          "dateUTC": "2026-12-09T18:01:26.685Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 07:01",
+          "dateUTC": "2026-12-10T06:01:18.489Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 10:01",
+          "dateUTC": "2026-12-10T09:01:14.863Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 13:01",
+          "dateUTC": "2026-12-10T12:01:16.727Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 16:01",
+          "dateUTC": "2026-12-10T15:01:22.380Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 19:01",
+          "dateUTC": "2026-12-10T18:01:23.648Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 07:01",
+          "dateUTC": "2026-12-11T06:01:16.808Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 10:01",
+          "dateUTC": "2026-12-11T09:01:16.942Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 13:01",
+          "dateUTC": "2026-12-11T12:01:19.918Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 16:01",
+          "dateUTC": "2026-12-11T15:01:20.608Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 19:01",
+          "dateUTC": "2026-12-11T18:01:27.218Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 07:01",
+          "dateUTC": "2026-12-12T06:01:18.903Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 10:01",
+          "dateUTC": "2026-12-12T09:01:16.409Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 13:01",
+          "dateUTC": "2026-12-12T12:01:17.446Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 16:01",
+          "dateUTC": "2026-12-12T15:01:16.433Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 19:01",
+          "dateUTC": "2026-12-12T18:01:21.533Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 07:01",
+          "dateUTC": "2026-12-13T06:01:19.136Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 10:01",
+          "dateUTC": "2026-12-13T09:01:18.230Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 13:01",
+          "dateUTC": "2026-12-13T12:01:19.829Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 16:01",
+          "dateUTC": "2026-12-13T15:01:16.632Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 19:01",
+          "dateUTC": "2026-12-13T18:01:23.760Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 07:01",
+          "dateUTC": "2026-12-14T06:01:18.120Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 10:01",
+          "dateUTC": "2026-12-14T09:01:18.090Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 13:01",
+          "dateUTC": "2026-12-14T12:01:21.553Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 16:01",
+          "dateUTC": "2026-12-14T15:01:26.096Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 19:01",
+          "dateUTC": "2026-12-14T18:01:25.612Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 07:01",
+          "dateUTC": "2026-12-15T06:01:20.110Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 10:01",
+          "dateUTC": "2026-12-15T09:01:18.736Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 13:01",
+          "dateUTC": "2026-12-15T12:01:23.699Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 16:01",
+          "dateUTC": "2026-12-15T15:01:25.592Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 19:01",
+          "dateUTC": "2026-12-15T18:01:30.079Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 07:01",
+          "dateUTC": "2026-12-16T06:01:20.601Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 10:01",
+          "dateUTC": "2026-12-16T09:01:20.917Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 13:01",
+          "dateUTC": "2026-12-16T12:01:21.909Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 16:01",
+          "dateUTC": "2026-12-16T15:01:25.710Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 19:01",
+          "dateUTC": "2026-12-16T18:01:28.856Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 07:01",
+          "dateUTC": "2026-12-17T06:01:20.331Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 10:01",
+          "dateUTC": "2026-12-17T09:01:20.519Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 13:01",
+          "dateUTC": "2026-12-17T12:01:23.947Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 16:01",
+          "dateUTC": "2026-12-17T15:01:31.409Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 19:01",
+          "dateUTC": "2026-12-17T18:01:30.972Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 07:01",
+          "dateUTC": "2026-12-18T06:01:24.803Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 10:01",
+          "dateUTC": "2026-12-18T09:01:21.388Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 13:01",
+          "dateUTC": "2026-12-18T12:01:23.124Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 16:01",
+          "dateUTC": "2026-12-18T15:01:25.449Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 19:01",
+          "dateUTC": "2026-12-18T18:01:28.600Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 07:01",
+          "dateUTC": "2026-12-19T06:01:22.462Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 10:01",
+          "dateUTC": "2026-12-19T09:01:20.342Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 13:01",
+          "dateUTC": "2026-12-19T12:01:22.249Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 16:01",
+          "dateUTC": "2026-12-19T15:01:23.648Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 19:01",
+          "dateUTC": "2026-12-19T18:01:26.230Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 07:01",
+          "dateUTC": "2026-12-20T06:01:20.660Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 10:01",
+          "dateUTC": "2026-12-20T09:01:20.588Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 13:01",
+          "dateUTC": "2026-12-20T12:01:20.821Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 16:01",
+          "dateUTC": "2026-12-20T15:01:21.416Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 19:01",
+          "dateUTC": "2026-12-20T18:01:25.617Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 07:01",
+          "dateUTC": "2026-12-21T06:01:23.431Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 10:01",
+          "dateUTC": "2026-12-21T09:01:23.804Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 13:01",
+          "dateUTC": "2026-12-21T12:01:25.246Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 16:01",
+          "dateUTC": "2026-12-21T15:01:27.279Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 19:01",
+          "dateUTC": "2026-12-21T18:01:31.588Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 07:01",
+          "dateUTC": "2026-12-22T06:01:25.483Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 10:01",
+          "dateUTC": "2026-12-22T09:01:23.263Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 13:01",
+          "dateUTC": "2026-12-22T12:01:28.565Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 16:01",
+          "dateUTC": "2026-12-22T15:01:26.836Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 19:01",
+          "dateUTC": "2026-12-22T18:01:30.624Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 07:01",
+          "dateUTC": "2026-12-23T06:01:26.804Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 10:01",
+          "dateUTC": "2026-12-23T09:01:25.692Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 13:01",
+          "dateUTC": "2026-12-23T12:01:26.121Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 16:01",
+          "dateUTC": "2026-12-23T15:01:27.056Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 19:01",
+          "dateUTC": "2026-12-23T18:01:30.851Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 07:01",
+          "dateUTC": "2026-12-24T06:01:24.727Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 10:01",
+          "dateUTC": "2026-12-24T09:01:23.139Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 13:01",
+          "dateUTC": "2026-12-24T12:01:27.198Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 16:01",
+          "dateUTC": "2026-12-24T15:01:25.379Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 19:01",
+          "dateUTC": "2026-12-24T18:01:28.418Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 07:01",
+          "dateUTC": "2026-12-25T06:01:24.153Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 10:01",
+          "dateUTC": "2026-12-25T09:01:23.279Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 13:01",
+          "dateUTC": "2026-12-25T12:01:27.612Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 16:01",
+          "dateUTC": "2026-12-25T15:01:25.039Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 19:01",
+          "dateUTC": "2026-12-25T18:01:30.425Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 07:01",
+          "dateUTC": "2026-12-26T06:01:21.004Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 10:01",
+          "dateUTC": "2026-12-26T09:01:22.574Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 13:01",
+          "dateUTC": "2026-12-26T12:01:22.932Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 16:01",
+          "dateUTC": "2026-12-26T15:01:23.677Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 19:01",
+          "dateUTC": "2026-12-26T18:01:27.516Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 07:01",
+          "dateUTC": "2026-12-27T06:01:37.746Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 10:01",
+          "dateUTC": "2026-12-27T09:01:22.388Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 13:01",
+          "dateUTC": "2026-12-27T12:01:24.368Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 16:01",
+          "dateUTC": "2026-12-27T15:01:24.889Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 19:01",
+          "dateUTC": "2026-12-27T18:01:31.980Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 07:01",
+          "dateUTC": "2026-12-28T06:01:26.282Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 10:01",
+          "dateUTC": "2026-12-28T09:01:26.597Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 13:01",
+          "dateUTC": "2026-12-28T12:01:27.958Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 15:54",
+          "dateUTC": "2026-12-28T14:54:02.862Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 16:01",
+          "dateUTC": "2026-12-28T15:01:28.808Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 19:01",
+          "dateUTC": "2026-12-28T18:01:34.683Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 07:01",
+          "dateUTC": "2026-12-29T06:01:27.901Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 10:01",
+          "dateUTC": "2026-12-29T09:01:27.379Z",
+          "price": null,
+          "listPrice": null,
+          "status": "échec",
+          "error": "Le site a refusé (code 403)",
+          "source": "automatique"
+        }
+      ]
+    },
+    {
+      "id": "lot-de-2-tabourets-hauts-arjenn-sklum",
+      "cat": "Maison & décoration",
+      "name": "Lot de 2 tabourets hauts Arjenn",
+      "model": "",
+      "shop": "Sklum",
+      "url": "https://www.sklum.com/fr/acheter-tabourets-hauts/107712-lot-de-2-tabourets-hauts-reglables-arjenn.html",
+      "price": 116.95,
+      "target": "",
+      "lowest": 116.95,
+      "date": "29/12/2026 10:01",
+      "notes": "",
+      "history": [
+        {
+          "date": "30/11/2026 12:00",
+          "dateUTC": "2026-11-30T11:00:00.000Z",
+          "price": 116.95,
+          "listPrice": 169.95,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 14:49",
+          "dateUTC": "2026-11-30T13:49:33.882Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 15:34",
+          "dateUTC": "2026-11-30T14:34:06.385Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 16:01",
+          "dateUTC": "2026-11-30T15:01:10.245Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "30/11/2026 19:01",
+          "dateUTC": "2026-11-30T18:01:13.896Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 07:01",
+          "dateUTC": "2026-12-01T06:01:11.204Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 10:01",
+          "dateUTC": "2026-12-01T09:01:11.775Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 13:01",
+          "dateUTC": "2026-12-01T12:01:11.372Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 16:01",
+          "dateUTC": "2026-12-01T15:01:16.560Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "01/12/2026 19:01",
+          "dateUTC": "2026-12-01T18:01:15.315Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 07:01",
+          "dateUTC": "2026-12-02T06:01:11.273Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 10:01",
+          "dateUTC": "2026-12-02T09:01:13.598Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 13:01",
+          "dateUTC": "2026-12-02T12:01:13.812Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 16:01",
+          "dateUTC": "2026-12-02T15:01:16.602Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "02/12/2026 19:01",
+          "dateUTC": "2026-12-02T18:01:17.853Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 07:01",
+          "dateUTC": "2026-12-03T06:01:13.352Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 10:01",
+          "dateUTC": "2026-12-03T09:01:12.618Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 13:01",
+          "dateUTC": "2026-12-03T12:01:14.121Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 16:01",
+          "dateUTC": "2026-12-03T15:01:15.463Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "03/12/2026 19:01",
+          "dateUTC": "2026-12-03T18:01:20.354Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 07:01",
+          "dateUTC": "2026-12-04T06:01:12.968Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 10:01",
+          "dateUTC": "2026-12-04T09:01:09.878Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 13:01",
+          "dateUTC": "2026-12-04T12:01:16.320Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 16:01",
+          "dateUTC": "2026-12-04T15:01:17.094Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "04/12/2026 19:01",
+          "dateUTC": "2026-12-04T18:01:19.216Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 07:01",
+          "dateUTC": "2026-12-05T06:01:10.839Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 10:01",
+          "dateUTC": "2026-12-05T09:01:20.261Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 13:01",
+          "dateUTC": "2026-12-05T12:01:11.137Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 16:01",
+          "dateUTC": "2026-12-05T15:01:10.779Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "05/12/2026 19:01",
+          "dateUTC": "2026-12-05T18:01:16.370Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 07:01",
+          "dateUTC": "2026-12-06T06:01:12.295Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 10:01",
+          "dateUTC": "2026-12-06T09:01:15.338Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 13:01",
+          "dateUTC": "2026-12-06T12:01:13.454Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 16:01",
+          "dateUTC": "2026-12-06T15:01:13.136Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "06/12/2026 19:01",
+          "dateUTC": "2026-12-06T18:01:17.048Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 07:01",
+          "dateUTC": "2026-12-07T06:01:16.357Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 10:01",
+          "dateUTC": "2026-12-07T09:01:16.686Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 13:01",
+          "dateUTC": "2026-12-07T12:01:18.218Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 16:01",
+          "dateUTC": "2026-12-07T15:01:17.314Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "07/12/2026 19:01",
+          "dateUTC": "2026-12-07T18:01:22.702Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 07:01",
+          "dateUTC": "2026-12-08T06:01:17.674Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 10:01",
+          "dateUTC": "2026-12-08T09:01:16.396Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 13:01",
+          "dateUTC": "2026-12-08T12:01:16.772Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 16:01",
+          "dateUTC": "2026-12-08T15:01:18.812Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "08/12/2026 19:01",
+          "dateUTC": "2026-12-08T18:01:23.877Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 07:01",
+          "dateUTC": "2026-12-09T06:01:16.571Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 10:01",
+          "dateUTC": "2026-12-09T09:01:17.474Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 13:01",
+          "dateUTC": "2026-12-09T12:01:21.026Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 16:01",
+          "dateUTC": "2026-12-09T15:01:22.005Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "09/12/2026 19:01",
+          "dateUTC": "2026-12-09T18:01:26.685Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 07:01",
+          "dateUTC": "2026-12-10T06:01:18.489Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 10:01",
+          "dateUTC": "2026-12-10T09:01:14.863Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 13:01",
+          "dateUTC": "2026-12-10T12:01:16.727Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 16:01",
+          "dateUTC": "2026-12-10T15:01:22.380Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "10/12/2026 19:01",
+          "dateUTC": "2026-12-10T18:01:23.648Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 07:01",
+          "dateUTC": "2026-12-11T06:01:16.808Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 10:01",
+          "dateUTC": "2026-12-11T09:01:16.942Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 13:01",
+          "dateUTC": "2026-12-11T12:01:19.918Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 16:01",
+          "dateUTC": "2026-12-11T15:01:20.608Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "11/12/2026 19:01",
+          "dateUTC": "2026-12-11T18:01:27.218Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 07:01",
+          "dateUTC": "2026-12-12T06:01:18.903Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 10:01",
+          "dateUTC": "2026-12-12T09:01:16.409Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 13:01",
+          "dateUTC": "2026-12-12T12:01:17.446Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 16:01",
+          "dateUTC": "2026-12-12T15:01:16.433Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "12/12/2026 19:01",
+          "dateUTC": "2026-12-12T18:01:21.533Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 07:01",
+          "dateUTC": "2026-12-13T06:01:19.136Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 10:01",
+          "dateUTC": "2026-12-13T09:01:18.230Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 13:01",
+          "dateUTC": "2026-12-13T12:01:19.829Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 16:01",
+          "dateUTC": "2026-12-13T15:01:16.632Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "13/12/2026 19:01",
+          "dateUTC": "2026-12-13T18:01:23.760Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 07:01",
+          "dateUTC": "2026-12-14T06:01:18.120Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 10:01",
+          "dateUTC": "2026-12-14T09:01:18.090Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 13:01",
+          "dateUTC": "2026-12-14T12:01:21.553Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 16:01",
+          "dateUTC": "2026-12-14T15:01:26.096Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "14/12/2026 19:01",
+          "dateUTC": "2026-12-14T18:01:25.612Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 07:01",
+          "dateUTC": "2026-12-15T06:01:20.110Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 10:01",
+          "dateUTC": "2026-12-15T09:01:18.736Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 13:01",
+          "dateUTC": "2026-12-15T12:01:23.699Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 16:01",
+          "dateUTC": "2026-12-15T15:01:25.592Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "15/12/2026 19:01",
+          "dateUTC": "2026-12-15T18:01:30.079Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 07:01",
+          "dateUTC": "2026-12-16T06:01:20.601Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 10:01",
+          "dateUTC": "2026-12-16T09:01:20.917Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 13:01",
+          "dateUTC": "2026-12-16T12:01:21.909Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 16:01",
+          "dateUTC": "2026-12-16T15:01:25.710Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "16/12/2026 19:01",
+          "dateUTC": "2026-12-16T18:01:28.856Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 07:01",
+          "dateUTC": "2026-12-17T06:01:20.331Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 10:01",
+          "dateUTC": "2026-12-17T09:01:20.519Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 13:01",
+          "dateUTC": "2026-12-17T12:01:23.947Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 16:01",
+          "dateUTC": "2026-12-17T15:01:31.409Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "17/12/2026 19:01",
+          "dateUTC": "2026-12-17T18:01:30.972Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 07:01",
+          "dateUTC": "2026-12-18T06:01:24.803Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 10:01",
+          "dateUTC": "2026-12-18T09:01:21.388Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 13:01",
+          "dateUTC": "2026-12-18T12:01:23.124Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 16:01",
+          "dateUTC": "2026-12-18T15:01:25.449Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "18/12/2026 19:01",
+          "dateUTC": "2026-12-18T18:01:28.600Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 07:01",
+          "dateUTC": "2026-12-19T06:01:22.462Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 10:01",
+          "dateUTC": "2026-12-19T09:01:20.342Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 13:01",
+          "dateUTC": "2026-12-19T12:01:22.249Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 16:01",
+          "dateUTC": "2026-12-19T15:01:23.648Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "19/12/2026 19:01",
+          "dateUTC": "2026-12-19T18:01:26.230Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 07:01",
+          "dateUTC": "2026-12-20T06:01:20.660Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 10:01",
+          "dateUTC": "2026-12-20T09:01:20.588Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 13:01",
+          "dateUTC": "2026-12-20T12:01:20.821Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 16:01",
+          "dateUTC": "2026-12-20T15:01:21.416Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "20/12/2026 19:01",
+          "dateUTC": "2026-12-20T18:01:25.617Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 07:01",
+          "dateUTC": "2026-12-21T06:01:23.431Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 10:01",
+          "dateUTC": "2026-12-21T09:01:23.804Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 13:01",
+          "dateUTC": "2026-12-21T12:01:25.246Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 16:01",
+          "dateUTC": "2026-12-21T15:01:27.279Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "21/12/2026 19:01",
+          "dateUTC": "2026-12-21T18:01:31.588Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 07:01",
+          "dateUTC": "2026-12-22T06:01:25.483Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 10:01",
+          "dateUTC": "2026-12-22T09:01:23.263Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 13:01",
+          "dateUTC": "2026-12-22T12:01:28.565Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 16:01",
+          "dateUTC": "2026-12-22T15:01:26.836Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "22/12/2026 19:01",
+          "dateUTC": "2026-12-22T18:01:30.624Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 07:01",
+          "dateUTC": "2026-12-23T06:01:26.804Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 10:01",
+          "dateUTC": "2026-12-23T09:01:25.692Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 13:01",
+          "dateUTC": "2026-12-23T12:01:26.121Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 16:01",
+          "dateUTC": "2026-12-23T15:01:27.056Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "23/12/2026 19:01",
+          "dateUTC": "2026-12-23T18:01:30.851Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 07:01",
+          "dateUTC": "2026-12-24T06:01:24.727Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 10:01",
+          "dateUTC": "2026-12-24T09:01:23.139Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 13:01",
+          "dateUTC": "2026-12-24T12:01:27.198Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 16:01",
+          "dateUTC": "2026-12-24T15:01:25.379Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "24/12/2026 19:01",
+          "dateUTC": "2026-12-24T18:01:28.418Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 07:01",
+          "dateUTC": "2026-12-25T06:01:24.153Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 10:01",
+          "dateUTC": "2026-12-25T09:01:23.279Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 13:01",
+          "dateUTC": "2026-12-25T12:01:27.612Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 16:01",
+          "dateUTC": "2026-12-25T15:01:25.039Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "25/12/2026 19:01",
+          "dateUTC": "2026-12-25T18:01:30.425Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 07:01",
+          "dateUTC": "2026-12-26T06:01:21.004Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 10:01",
+          "dateUTC": "2026-12-26T09:01:22.574Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 13:01",
+          "dateUTC": "2026-12-26T12:01:22.932Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 16:01",
+          "dateUTC": "2026-12-26T15:01:23.677Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "26/12/2026 19:01",
+          "dateUTC": "2026-12-26T18:01:27.516Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 07:01",
+          "dateUTC": "2026-12-27T06:01:37.746Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 10:01",
+          "dateUTC": "2026-12-27T09:01:22.388Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 13:01",
+          "dateUTC": "2026-12-27T12:01:24.368Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 16:01",
+          "dateUTC": "2026-12-27T15:01:24.889Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "27/12/2026 19:01",
+          "dateUTC": "2026-12-27T18:01:31.980Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 07:01",
+          "dateUTC": "2026-12-28T06:01:26.282Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 10:01",
+          "dateUTC": "2026-12-28T09:01:26.597Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 13:01",
+          "dateUTC": "2026-12-28T12:01:27.958Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 15:54",
+          "dateUTC": "2026-12-28T14:54:02.862Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 16:01",
+          "dateUTC": "2026-12-28T15:01:28.808Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "28/12/2026 19:01",
+          "dateUTC": "2026-12-28T18:01:34.683Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 07:01",
+          "dateUTC": "2026-12-29T06:01:27.901Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        },
+        {
+          "date": "29/12/2026 10:01",
+          "dateUTC": "2026-12-29T09:01:27.379Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "automatique"
+        }
+      ]
+    },
+    {
+      "id": "samsung-the-frame-pro-55-ls03hw",
+      "cat": "Tech",
+      "name": "Samsung The Frame Pro Neo QLED 55 pouces (2026)",
+      "model": "TQ55LS03HWUXXC",
+      "shop": "Samsung France",
+      "url": "https://www.samsung.com/fr/lifestyle-tvs/the-frame/ls03hw-55-inch-the-frame-tq55ls03hwuxxc/",
+      "price": "",
+      "target": "",
+      "lowest": "",
+      "date": "",
+      "notes": "TV 55 pouces Neo QLED 4K – prix à relever",
+      "history": []
+    },
+    {
+      "id": "fauteuil-pivotant-pulp-maisons-du-monde",
+      "cat": "Maison & décoration",
+      "name": "Fauteuil pivotant Pulp – jacquard beige et vert kaki",
+      "model": "Réf. 246139",
+      "shop": "Maisons du Monde",
+      "url": "https://www.maisonsdumonde.com/FR/fr/p/fauteuil-pivotant-motif-jacquard-beige-et-vert-kaki-pulp-246139.htm",
+      "price": "",
+      "target": "",
+      "lowest": "",
+      "date": "",
+      "notes": "Prix à relever",
+      "history": []
+    },
+    {
+      "id": "therabody-theraface-mask",
+      "cat": "Beauté & bien-être",
+      "name": "Therabody TheraFace Mask",
+      "model": "Masque LED classique",
+      "shop": "Therabody",
+      "url": "https://www.therabody.eu/fr-bn/products/theraface-mask",
+      "price": "",
+      "target": "",
+      "lowest": "",
+      "date": "",
+      "notes": "Prix à relever – comparer les offres européennes",
+      "history": []
+    }
+  ]
+}
