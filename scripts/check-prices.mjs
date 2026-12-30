@@ -116,8 +116,8 @@ catch (e) {
 if (!Array.isArray(state.items)||!state.items.length) throw new Error('Liste de surveillance vide');
 const items=await Promise.all(state.items.map(check));
 const successful=items.filter(x=>x.lastCheckStatus==='ok').length;
-const result={checkedAt:new Date().toISOString(),schedule:'Chaque lundi à 06:00 UTC (07:00 en hiver / 08:00 en été, heure de Paris)',total:items.length,successful,failed:items.length-successful,items};
+const result={checkedAt:new Date().toISOString(),schedule:'Chaque jour à 06:00 UTC (07:00 en hiver / 08:00 en été, heure de Paris)',total:items.length,successful,failed:items.length-successful,items};
 await mkdir(path.dirname(dataFile),{recursive:true});
 await writeFile(dataFile,JSON.stringify(result,null,2)+'\n','utf8');
-console.log('Contrôle terminé : '+successful+'/'+items.length+' prix lus ; '+(items.length-successful)+' indisponibles.');
+console.log('Contrôle quotidien terminé : '+successful+'/'+items.length+' prix lus ; '+(items.length-successful)+' indisponibles.');
 for (const p of items) console.log(p.shop+' | '+p.name+' | '+p.lastCheckStatus+' | '+(p.lastCheckStatus==='ok'?p.price+' €':p.lastCheckError));
