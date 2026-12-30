@@ -1,16 +1,16 @@
-name: Weekly price check
+name: Daily price check
 
 on:
   schedule:
-    # Monday 06:00 UTC = 07:00 Paris in winter / 08:00 in summer.
-    - cron: '0 6 * * 1'
+    # Daily at 06:00 UTC = 07:00 Paris in winter / 08:00 in summer.
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: weekly-price-check
+  group: daily-price-check
   cancel-in-progress: false
 
 jobs:
@@ -36,6 +36,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else
-            git commit -m "chore: update weekly product prices"
+            git commit -m "chore: update daily product prices"
             git push origin HEAD:main
           fi
