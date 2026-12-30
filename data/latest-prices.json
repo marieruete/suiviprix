@@ -1,9 +1,9 @@
 {
-  "checkedAt": null,
+  "checkedAt": "2026-12-30T23:53:13.062Z",
   "schedule": "Chaque jour à 06:00 UTC (07:00 en hiver / 08:00 en été, heure de Paris)",
   "total": 8,
-  "successful": 0,
-  "failed": 0,
+  "successful": 5,
+  "failed": 3,
   "items": [
     {
       "id": "fauteuil-paraty-habitat-belgique",
@@ -15,7 +15,7 @@
       "price": 559,
       "target": "",
       "lowest": 399,
-      "date": "29/12/2026 10:01",
+      "date": "31/12/2026 00:53",
       "notes": "",
       "history": [
         {
@@ -1349,8 +1349,21 @@
           "status": "ok",
           "error": null,
           "source": "automatique"
+        },
+        {
+          "date": "31/12/2026 00:53",
+          "dateUTC": "2026-12-30T23:53:10.322Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
-      ]
+      ],
+      "checkedAtISO": "2026-12-30T23:53:10.322Z",
+      "lastCheckStatus": "ok",
+      "lastCheckError": "",
+      "lastCheckSource": "schema.org Offer"
     },
     {
       "id": "fauteuil-paraty-habitat-france",
@@ -1362,7 +1375,7 @@
       "price": 549,
       "target": "",
       "lowest": 399,
-      "date": "29/12/2026 10:01",
+      "date": "31/12/2026 00:53",
       "notes": "",
       "history": [
         {
@@ -2696,8 +2709,21 @@
           "status": "ok",
           "error": null,
           "source": "automatique"
+        },
+        {
+          "date": "31/12/2026 00:53",
+          "dateUTC": "2026-12-30T23:53:10.480Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
-      ]
+      ],
+      "checkedAtISO": "2026-12-30T23:53:10.480Z",
+      "lastCheckStatus": "ok",
+      "lastCheckError": "",
+      "lastCheckSource": "schema.org Offer"
     },
     {
       "id": "fauteuil-paraty-maison-canali-corse",
@@ -2709,7 +2735,7 @@
       "price": 604,
       "target": "",
       "lowest": 604,
-      "date": "29/12/2026 10:01",
+      "date": "31/12/2026 00:53",
       "notes": "",
       "history": [
         {
@@ -4043,8 +4069,21 @@
           "status": "ok",
           "error": null,
           "source": "automatique"
+        },
+        {
+          "date": "31/12/2026 00:53",
+          "dateUTC": "2026-12-30T23:53:10.481Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
-      ]
+      ],
+      "checkedAtISO": "2026-12-30T23:53:10.481Z",
+      "lastCheckStatus": "ok",
+      "lastCheckError": "",
+      "lastCheckSource": "schema.org Offer"
     },
     {
       "id": "canap-lazare-3-places-convertible-la-redoute-belgique",
@@ -4056,7 +4095,7 @@
       "price": 3600,
       "target": "",
       "lowest": 3060,
-      "date": "02/12/2026 00:21",
+      "date": "31/12/2026 00:53",
       "notes": "",
       "history": [
         {
@@ -5399,8 +5438,20 @@
           "status": "échec",
           "error": "Le site a refusé (code 403)",
           "source": "automatique"
+        },
+        {
+          "date": "31/12/2026 00:53",
+          "dateUTC": "2026-12-30T23:53:10.482Z",
+          "price": null,
+          "listPrice": null,
+          "status": "error",
+          "error": "HTTP 403",
+          "source": "github-actions-weekly"
         }
-      ]
+      ],
+      "checkedAtISO": "2026-12-30T23:53:10.482Z",
+      "lastCheckStatus": "error",
+      "lastCheckError": "HTTP 403"
     },
     {
       "id": "lot-de-2-tabourets-hauts-arjenn-sklum",
@@ -5412,7 +5463,7 @@
       "price": 116.95,
       "target": "",
       "lowest": 116.95,
-      "date": "29/12/2026 10:01",
+      "date": "31/12/2026 00:53",
       "notes": "",
       "history": [
         {
@@ -6746,8 +6797,21 @@
           "status": "ok",
           "error": null,
           "source": "automatique"
+        },
+        {
+          "date": "31/12/2026 00:53",
+          "dateUTC": "2026-12-30T23:53:10.483Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
-      ]
+      ],
+      "checkedAtISO": "2026-12-30T23:53:10.483Z",
+      "lastCheckStatus": "ok",
+      "lastCheckError": "",
+      "lastCheckSource": "schema.org Offer"
     },
     {
       "id": "samsung-the-frame-pro-55-ls03hw",
@@ -6759,9 +6823,22 @@
       "price": "",
       "target": "",
       "lowest": "",
-      "date": "",
+      "date": "31/12/2026 00:53",
       "notes": "TV 55 pouces Neo QLED 4K – prix à relever",
-      "history": []
+      "history": [
+        {
+          "date": "31/12/2026 00:53",
+          "dateUTC": "2026-12-30T23:53:10.483Z",
+          "price": null,
+          "listPrice": null,
+          "status": "error",
+          "error": "HTTP 403",
+          "source": "github-actions-weekly"
+        }
+      ],
+      "checkedAtISO": "2026-12-30T23:53:10.483Z",
+      "lastCheckStatus": "error",
+      "lastCheckError": "HTTP 403"
     },
     {
       "id": "fauteuil-pivotant-pulp-maisons-du-monde",
@@ -6773,9 +6850,22 @@
       "price": "",
       "target": "",
       "lowest": "",
-      "date": "",
+      "date": "31/12/2026 00:53",
       "notes": "Prix à relever",
-      "history": []
+      "history": [
+        {
+          "date": "31/12/2026 00:53",
+          "dateUTC": "2026-12-30T23:53:10.484Z",
+          "price": null,
+          "listPrice": null,
+          "status": "error",
+          "error": "HTTP 403",
+          "source": "github-actions-weekly"
+        }
+      ],
+      "checkedAtISO": "2026-12-30T23:53:10.484Z",
+      "lastCheckStatus": "error",
+      "lastCheckError": "HTTP 403"
     },
     {
       "id": "therabody-theraface-mask",
@@ -6784,12 +6874,26 @@
       "model": "Masque LED classique",
       "shop": "Therabody",
       "url": "https://www.therabody.eu/fr-bn/products/theraface-mask",
-      "price": "",
+      "price": 629,
       "target": "",
-      "lowest": "",
-      "date": "",
+      "lowest": 629,
+      "date": "31/12/2026 00:53",
       "notes": "Prix à relever – comparer les offres européennes",
-      "history": []
+      "history": [
+        {
+          "date": "31/12/2026 00:53",
+          "dateUTC": "2026-12-30T23:53:10.485Z",
+          "price": 629,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
+        }
+      ],
+      "checkedAtISO": "2026-12-30T23:53:10.485Z",
+      "lastCheckStatus": "ok",
+      "lastCheckError": "",
+      "lastCheckSource": "schema.org Offer"
     }
   ]
 }
