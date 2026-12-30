@@ -1,10 +1,16 @@
-name: Daily price check
+name: Daily automatic price check
 
 on:
   schedule:
     # Daily at 06:00 UTC = 07:00 Paris in winter / 08:00 in summer.
     - cron: '0 6 * * *'
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/price-check.yml'
+      - 'scripts/check-prices.mjs'
 
 permissions:
   contents: write
