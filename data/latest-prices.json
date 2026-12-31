@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-30T23:53:13.062Z",
+  "checkedAt": "2026-12-31T07:00:04.738Z",
   "schedule": "Chaque jour à 06:00 UTC (07:00 en hiver / 08:00 en été, heure de Paris)",
   "total": 8,
-  "successful": 5,
-  "failed": 3,
+  "successful": 6,
+  "failed": 2,
   "items": [
     {
       "id": "fauteuil-paraty-habitat-belgique",
@@ -15,7 +15,7 @@
       "price": 559,
       "target": "",
       "lowest": 399,
-      "date": "31/12/2026 00:53",
+      "date": "31/12/2026 08:00",
       "notes": "",
       "history": [
         {
@@ -1358,9 +1358,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "31/12/2026 08:00",
+          "dateUTC": "2026-12-31T07:00:02.761Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2026-12-30T23:53:10.322Z",
+      "checkedAtISO": "2026-12-31T07:00:02.761Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -1375,7 +1384,7 @@
       "price": 549,
       "target": "",
       "lowest": 399,
-      "date": "31/12/2026 00:53",
+      "date": "31/12/2026 08:00",
       "notes": "",
       "history": [
         {
@@ -2718,9 +2727,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "31/12/2026 08:00",
+          "dateUTC": "2026-12-31T07:00:02.792Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2026-12-30T23:53:10.480Z",
+      "checkedAtISO": "2026-12-31T07:00:02.792Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -2735,7 +2753,7 @@
       "price": 604,
       "target": "",
       "lowest": 604,
-      "date": "31/12/2026 00:53",
+      "date": "31/12/2026 08:00",
       "notes": "",
       "history": [
         {
@@ -4078,9 +4096,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "31/12/2026 08:00",
+          "dateUTC": "2026-12-31T07:00:02.793Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2026-12-30T23:53:10.481Z",
+      "checkedAtISO": "2026-12-31T07:00:02.793Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -4095,7 +4122,7 @@
       "price": 3600,
       "target": "",
       "lowest": 3060,
-      "date": "31/12/2026 00:53",
+      "date": "31/12/2026 08:00",
       "notes": "",
       "history": [
         {
@@ -5447,9 +5474,18 @@
           "status": "error",
           "error": "HTTP 403",
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "31/12/2026 08:00",
+          "dateUTC": "2026-12-31T07:00:02.793Z",
+          "price": null,
+          "listPrice": null,
+          "status": "error",
+          "error": "HTTP 403",
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2026-12-30T23:53:10.482Z",
+      "checkedAtISO": "2026-12-31T07:00:02.793Z",
       "lastCheckStatus": "error",
       "lastCheckError": "HTTP 403"
     },
@@ -5463,7 +5499,7 @@
       "price": 116.95,
       "target": "",
       "lowest": 116.95,
-      "date": "31/12/2026 00:53",
+      "date": "31/12/2026 08:00",
       "notes": "",
       "history": [
         {
@@ -6806,9 +6842,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "31/12/2026 08:00",
+          "dateUTC": "2026-12-31T07:00:02.794Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2026-12-30T23:53:10.483Z",
+      "checkedAtISO": "2026-12-31T07:00:02.794Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -6820,10 +6865,10 @@
       "model": "TQ55LS03HWUXXC",
       "shop": "Samsung France",
       "url": "https://www.samsung.com/fr/lifestyle-tvs/the-frame/ls03hw-55-inch-the-frame-tq55ls03hwuxxc/",
-      "price": "",
+      "price": 1499,
       "target": "",
-      "lowest": "",
-      "date": "31/12/2026 00:53",
+      "lowest": 1499,
+      "date": "31/12/2026 08:00",
       "notes": "TV 55 pouces Neo QLED 4K – prix à relever",
       "history": [
         {
@@ -6834,11 +6879,21 @@
           "status": "error",
           "error": "HTTP 403",
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "31/12/2026 08:00",
+          "dateUTC": "2026-12-31T07:00:02.795Z",
+          "price": 1499,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2026-12-30T23:53:10.483Z",
-      "lastCheckStatus": "error",
-      "lastCheckError": "HTTP 403"
+      "checkedAtISO": "2026-12-31T07:00:02.795Z",
+      "lastCheckStatus": "ok",
+      "lastCheckError": "",
+      "lastCheckSource": "schema.org Offer"
     },
     {
       "id": "fauteuil-pivotant-pulp-maisons-du-monde",
@@ -6850,7 +6905,7 @@
       "price": "",
       "target": "",
       "lowest": "",
-      "date": "31/12/2026 00:53",
+      "date": "31/12/2026 08:00",
       "notes": "Prix à relever",
       "history": [
         {
@@ -6861,9 +6916,18 @@
           "status": "error",
           "error": "HTTP 403",
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "31/12/2026 08:00",
+          "dateUTC": "2026-12-31T07:00:02.795Z",
+          "price": null,
+          "listPrice": null,
+          "status": "error",
+          "error": "HTTP 403",
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2026-12-30T23:53:10.484Z",
+      "checkedAtISO": "2026-12-31T07:00:02.795Z",
       "lastCheckStatus": "error",
       "lastCheckError": "HTTP 403"
     },
@@ -6877,7 +6941,7 @@
       "price": 629,
       "target": "",
       "lowest": 629,
-      "date": "31/12/2026 00:53",
+      "date": "31/12/2026 08:00",
       "notes": "Prix à relever – comparer les offres européennes",
       "history": [
         {
@@ -6888,9 +6952,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "31/12/2026 08:00",
+          "dateUTC": "2026-12-31T07:00:02.796Z",
+          "price": 629,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2026-12-30T23:53:10.485Z",
+      "checkedAtISO": "2026-12-31T07:00:02.796Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
