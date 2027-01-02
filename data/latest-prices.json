@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T07:03:15.471Z",
+  "checkedAt": "2027-01-02T06:48:30.269Z",
   "schedule": "Chaque jour à 06:00 UTC (07:00 en hiver / 08:00 en été, heure de Paris)",
   "total": 8,
   "successful": 6,
@@ -15,7 +15,7 @@
       "price": 559,
       "target": "",
       "lowest": 399,
-      "date": "01/01/2027 08:03",
+      "date": "02/01/2027 07:48",
       "notes": "",
       "history": [
         {
@@ -1376,9 +1376,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "02/01/2027 07:48",
+          "dateUTC": "2027-01-02T06:48:27.160Z",
+          "price": 559,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2027-01-01T07:03:11.927Z",
+      "checkedAtISO": "2027-01-02T06:48:27.160Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -1393,7 +1402,7 @@
       "price": 549,
       "target": "",
       "lowest": 399,
-      "date": "01/01/2027 08:03",
+      "date": "02/01/2027 07:48",
       "notes": "",
       "history": [
         {
@@ -2754,9 +2763,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "02/01/2027 07:48",
+          "dateUTC": "2027-01-02T06:48:27.211Z",
+          "price": 549,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2027-01-01T07:03:11.962Z",
+      "checkedAtISO": "2027-01-02T06:48:27.211Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -2771,7 +2789,7 @@
       "price": 604,
       "target": "",
       "lowest": 604,
-      "date": "01/01/2027 08:03",
+      "date": "02/01/2027 07:48",
       "notes": "",
       "history": [
         {
@@ -4132,9 +4150,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "02/01/2027 07:48",
+          "dateUTC": "2027-01-02T06:48:27.212Z",
+          "price": 604,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2027-01-01T07:03:11.962Z",
+      "checkedAtISO": "2027-01-02T06:48:27.212Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -4149,7 +4176,7 @@
       "price": 3600,
       "target": "",
       "lowest": 3060,
-      "date": "01/01/2027 08:03",
+      "date": "02/01/2027 07:48",
       "notes": "",
       "history": [
         {
@@ -5519,9 +5546,18 @@
           "status": "error",
           "error": "HTTP 403",
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "02/01/2027 07:48",
+          "dateUTC": "2027-01-02T06:48:27.213Z",
+          "price": null,
+          "listPrice": null,
+          "status": "error",
+          "error": "HTTP 403",
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2027-01-01T07:03:11.963Z",
+      "checkedAtISO": "2027-01-02T06:48:27.213Z",
       "lastCheckStatus": "error",
       "lastCheckError": "HTTP 403"
     },
@@ -5535,7 +5571,7 @@
       "price": 116.95,
       "target": "",
       "lowest": 116.95,
-      "date": "01/01/2027 08:03",
+      "date": "02/01/2027 07:48",
       "notes": "",
       "history": [
         {
@@ -6896,9 +6932,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "02/01/2027 07:48",
+          "dateUTC": "2027-01-02T06:48:27.214Z",
+          "price": 116.95,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2027-01-01T07:03:11.964Z",
+      "checkedAtISO": "2027-01-02T06:48:27.214Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -6913,7 +6958,7 @@
       "price": 1499,
       "target": "",
       "lowest": 1499,
-      "date": "01/01/2027 08:03",
+      "date": "02/01/2027 07:48",
       "notes": "TV 55 pouces Neo QLED 4K – prix à relever",
       "history": [
         {
@@ -6942,9 +6987,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "02/01/2027 07:48",
+          "dateUTC": "2027-01-02T06:48:27.215Z",
+          "price": 1499,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2027-01-01T07:03:11.965Z",
+      "checkedAtISO": "2027-01-02T06:48:27.215Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
@@ -6959,7 +7013,7 @@
       "price": "",
       "target": "",
       "lowest": "",
-      "date": "01/01/2027 08:03",
+      "date": "02/01/2027 07:48",
       "notes": "Prix à relever",
       "history": [
         {
@@ -6988,9 +7042,18 @@
           "status": "error",
           "error": "HTTP 403",
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "02/01/2027 07:48",
+          "dateUTC": "2027-01-02T06:48:27.216Z",
+          "price": null,
+          "listPrice": null,
+          "status": "error",
+          "error": "HTTP 403",
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2027-01-01T07:03:11.966Z",
+      "checkedAtISO": "2027-01-02T06:48:27.216Z",
       "lastCheckStatus": "error",
       "lastCheckError": "HTTP 403"
     },
@@ -7004,7 +7067,7 @@
       "price": 449,
       "target": "",
       "lowest": 449,
-      "date": "01/01/2027 08:03",
+      "date": "02/01/2027 07:48",
       "notes": "Prix à relever – comparer les offres européennes",
       "history": [
         {
@@ -7033,9 +7096,18 @@
           "status": "ok",
           "error": null,
           "source": "github-actions-weekly"
+        },
+        {
+          "date": "02/01/2027 07:48",
+          "dateUTC": "2027-01-02T06:48:27.217Z",
+          "price": 449,
+          "listPrice": null,
+          "status": "ok",
+          "error": null,
+          "source": "github-actions-weekly"
         }
       ],
-      "checkedAtISO": "2027-01-01T07:03:11.966Z",
+      "checkedAtISO": "2027-01-02T06:48:27.217Z",
       "lastCheckStatus": "ok",
       "lastCheckError": "",
       "lastCheckSource": "schema.org Offer"
